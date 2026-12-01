@@ -21,7 +21,7 @@ import { LucideAngularModule, Copy, Check, AlertTriangle } from 'lucide-angular'
         </p>
 
         <div class="bg-slate-900 border border-slate-700 rounded-lg px-4 py-3 flex items-center justify-between mb-6 gap-3">
-          <code class="font-mono text-sky-400 text-sm truncate">flamebaze-console admin create &lt;username&gt;</code>
+          <code class="font-mono text-sky-400 text-sm truncate">flamebaze admin create &lt;username&gt;</code>
           <button
             (click)="copyCommand()"
             class="bg-slate-700 hover:bg-slate-600 text-slate-200 px-3 py-1.5 rounded-md text-xs shrink-0 transition-colors flex items-center gap-1.5"
@@ -68,7 +68,7 @@ export class NoAdminComponent implements OnInit {
   }
 
   copyCommand() {
-    navigator.clipboard.writeText('flamebaze-console admin create admin');
+    navigator.clipboard.writeText('flamebaze admin create admin');
     this.copied.set(true);
     setTimeout(() => this.copied.set(false), 2000);
   }
