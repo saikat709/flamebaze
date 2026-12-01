@@ -131,22 +131,24 @@ curl -fsSL https://raw.githubusercontent.com/flamebaze/installer/main/install.sh
 
 ## Admin Account Initialization
 
-Flamebaze ships with **zero default passwords**. Before accessing the console, create your primary administrator account via the CLI:
+Flamebaze ships with **zero default passwords**. Before accessing the console, create your primary administrator account via the unified `flamebaze` CLI (when installed via the [installer](https://github.com/flamebaze/installer)):
 
 ```bash
-flamebaze-console admin create myadmin
+flamebaze admin create myadmin
 ```
 You will be prompted to enter and confirm a password (minimum 10 characters).
 
 To list all current administrators:
 ```bash
-flamebaze-console admin list
+flamebaze admin list
 ```
 
 To reset an admin password (invalidates all active sessions):
 ```bash
-flamebaze-console admin reset-password myadmin
+flamebaze admin reset-password myadmin
 ```
+
+> **Building from source?** Use `make admin-create USER=myadmin` (or `cargo run -p flamebaze-console-bin -- admin create myadmin`).
 
 ---
 
